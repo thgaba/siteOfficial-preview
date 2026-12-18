@@ -1,4 +1,4 @@
-name: DH-0.0.26-preview.zip
+name: Publicar DH Preview
 
 on:
   push:
@@ -24,7 +24,7 @@ jobs:
       - name: Extrair site
         run: |
           mkdir -p public
-          unzip -o "DH-0.0.25-preview.zip" -d public
+          unzip -o "DH-0.0.27-preview.zip" -d public
           test -f public/index.html
           touch public/.nojekyll
 
