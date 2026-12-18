@@ -1,4 +1,4 @@
-name: Publicar DH Preview
+name: DH-0.0.26-preview.zip
 
 on:
   push:
